@@ -1,0 +1,1104 @@
+/* CSS yang sudah ada tetap dipertahankan, hanya menambahkan koreksi */
+
+/* Koreksi untuk logo - memperkecil ukuran logo */
+.logo-image {
+    width: 50px;   /* Diperkecil dari 35px */
+    height: 50px;  /* Diperkecil dari 35px */
+    border-radius: 50%;
+    object-fit: cover;
+    border: none;
+}
+
+/* Fallback logo juga diperkecil */
+.logo-img {
+    width: 50px;   /* Diperkecil */
+    height: 50px;  /* Diperkecil */
+    font-size: 0.8rem; /* Diperkecil */
+}
+
+/* Logo text disesuaikan */
+.logo-text h1 {
+    font-size: 1.1rem; /* Diperkecil dari 1.3rem */
+    color: var(--primary);
+    line-height: 1.2;
+}
+
+.logo-text p {
+    font-size: 0.65rem; /* Diperkecil dari 0.7rem */
+    color: var(--text);
+    margin: 0;
+}
+
+/* Header container spacing diperbaiki */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    gap: 15px;
+}
+
+/* Logo container spacing */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Diperkecil dari 10px */
+    flex-shrink: 0;
+    min-width: 0;
+}
+
+/* Navigation Styles - Horizontal Scrollable */
+nav {
+    max-width: 500px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 5px;
+    flex: 1;
+    min-width: 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 12px; /* Diperkecil dari 20px */
+    padding-bottom: 5px;
+    flex-wrap: nowrap;
+    width: max-content;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    white-space: nowrap;
+    padding: 6px 10px; /* Diperkecil dari 8px 12px */
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+/* Header actions spacing */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px; /* Diperkecil dari 15px */
+    flex-shrink: 0;
+}
+
+/* Hero section margin top disesuaikan dengan header yang lebih kecil */
+.hero {
+    margin-top: 60px; /* Diperkecil dari 70px */
+}
+
+/* Responsive design untuk mobile */
+@media (max-width: 768px) {
+    .logo-image {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .logo-text h1 {
+        font-size: 1rem;
+    }
+    
+    .logo-text p {
+        font-size: 0.6rem;
+    }
+    
+    .header-container {
+        padding: 8px 0;
+    }
+}
+
+/* CSS lainnya tetap sama seperti yang Anda berikan */* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --primary: #5878e2;
+    --secondary: #059669;
+    --accent: #f59e0b;
+    --light: #f8fafc;
+    --dark: #1e293b;
+    --text: #334155;
+    --card-bg: #ffffff;
+    --section-bg: #f1f5f9;
+    --header-bg: #ffffff;
+    --border: #e2e8f0;
+}
+
+.dark-mode {
+    --light: #0f172a;
+    --dark: #f8fafc;
+    --text: #e2e8f0;
+    --card-bg: #1e293b;
+    --section-bg: #1e293b;
+    --header-bg: #1e293b;
+    --border: #374151;
+}
+
+body {
+    background-color: var(--light);
+    color: var(--text);
+    transition: all 0.3s ease;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header Styles */
+header {
+    background-color: var(--header-bg);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+/* Header Container - spacing diperbaiki */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    gap: 20px;
+}
+
+/* Logo Image Styles - border dihapus, ukuran disesuaikan */
+.logo-image {
+    width: 50px;
+    height: 50px;
+    border-radius: 13%;
+    object-fit: cover;
+    /* Border dihapus sesuai permintaan */
+}
+
+/* Logo container - digeser ke kanan */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    margin-right: auto;
+    padding-left: 30px; /* Geser logo dari pinggir kiri */
+}
+
+
+/* Navigation Styles - diberi ruang lebih */
+nav {
+    flex: 1;
+    max-width: 500px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 5px;
+    min-width: 0;
+    margin: 0 20px; /* Beri jarak dari logo dan search bar */
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 12px;
+    padding-bottom: 5px;
+    flex-wrap: nowrap;
+    width: max-content;
+    justify-content: center; /* Pusatkan navigasi */
+}
+
+/* Header actions - digeser ke kiri */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+    margin-left: auto;
+    padding-right: 45px; /* Geser dari pinggir kanan */
+}
+
+/* Search box styling */
+.search-box {
+    display: flex;
+    align-items: center;
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 5px 15px;
+    border: 1px solid var(--border);
+    transition: all 0.3s ease;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    padding: 5px;
+    width: 150px;
+    color: var(--text);
+}
+
+.theme-toggle {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: var(--text);
+    transition: all 0.3s ease;
+}
+
+.mobile-menu {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--text);
+}
+
+/* Navigation link styles */
+nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    white-space: nowrap;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+nav a:hover {
+    color: var(--primary);
+    background: var(--section-bg);
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background-color: var(--primary);
+    transition: width 0.3s;
+}
+
+nav a:hover::after {
+    width: 80%;
+}
+
+/* Active state */
+nav a.active {
+    color: var(--primary);
+    background: var(--section-bg);
+}
+
+nav a.active::after {
+    width: 80%;
+}
+
+/* Hero section margin top */
+.hero {
+    margin-top: 70px;
+    background: linear-gradient(135deg, var(--primary), #1e3a8a);
+    color: white;
+    padding: 150px 0 100px;
+    text-align: center;
+}
+
+/* Responsive design untuk mobile */
+@media (max-width: 768px) {
+    .logo-image {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .logo-text h1 {
+        font-size: 1rem;
+    }
+    
+    .logo-text p {
+        font-size: 0.6rem;
+    }
+    
+    .header-container {
+        padding: 8px 0;
+        gap: 15px;
+    }
+    
+    .logo {
+        padding-left: 10px;
+    }
+    
+    .header-actions {
+        padding-right: 10px;
+        gap: 10px;
+    }
+    
+    .search-box {
+        display: none; /* Sembunyikan search box di mobile */
+    }
+    
+    nav {
+        margin: 0 15px;
+    }
+    
+    nav ul {
+        gap: 8px;
+    }
+}
+
+/* Untuk layar sangat kecil */
+@media (max-width: 480px) {
+    .logo-text h1 {
+        font-size: 0.9rem;
+    }
+    
+    .logo-text p {
+        display: none; /* Sembunyikan tagline di mobile sangat kecil */
+    }
+    
+    .header-actions {
+        gap: 8px;
+    }
+    
+    .logo {
+        padding-left: 5px;
+    }
+    
+    .header-actions {
+        padding-right: 5px;
+    }
+}
+
+/* Navigation Styles - Horizontal Scrollable */
+nav {
+    max-width: 500px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 5px;
+    flex: 1;
+    min-width: 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding-bottom: 5px;
+    flex-wrap: nowrap;
+    width: max-content;
+}
+
+/* Hide scrollbar for clean look */
+nav::-webkit-scrollbar {
+    height: 4px;
+}
+
+nav::-webkit-scrollbar-track {
+    background: var(--section-bg);
+    border-radius: 10px;
+}
+
+nav::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 10px;
+}
+
+nav::-webkit-scrollbar-thumb:hover {
+    background: var(--secondary);
+}
+
+/* Firefox */
+nav {
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary) var(--section-bg);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    white-space: nowrap;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    color: var(--primary);
+    background: var(--section-bg);
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background-color: var(--primary);
+    transition: width 0.3s;
+}
+
+nav a:hover::after {
+    width: 80%;
+}
+
+/* Active state */
+nav a.active {
+    color: var(--primary);
+    background: var(--section-bg);
+}
+
+nav a.active::after {
+    width: 80%;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 5px 15px;
+    border: 1px solid var(--border);
+    transition: all 0.3s ease;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    padding: 5px;
+    width: 150px;
+    color: var(--text);
+}
+
+.theme-toggle {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: var(--text);
+    transition: all 0.3s ease;
+}
+
+.mobile-menu {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--text);
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--primary), #1e3a8a);
+    color: white;
+    padding: 150px 0 100px;
+    text-align: center;
+    margin-top: 70px; /* Diperkecil dari 80px */
+}
+
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: var(--accent);
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #d97706;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    margin-left: 10px;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--primary);
+}
+
+/* Section Styles */
+section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 2rem;
+    color: var(--primary);
+    position: relative;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.section-title h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background-color: var(--accent);
+}
+
+.section-title p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: var(--text);
+}
+
+/* Profile Section */
+.profile-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.profile-img {
+    background-color: var(--card-bg);
+    height: 400px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    position: relative;
+}
+
+/* School Photo Styles */
+.school-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.school-photo:hover {
+    transform: scale(1.02);
+}
+
+.photo-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: var(--text);
+    text-align: center;
+}
+
+/* Jika gambar tidak load, tampilkan placeholder */
+.profile-img:has(.school-photo[src=""]) .photo-placeholder,
+.profile-img:not(:has(.school-photo[src])) .photo-placeholder {
+    display: flex;
+}
+
+.profile-text h3 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: var(--primary);
+}
+
+/* Visi Misi */
+.visi-misi {
+    background-color: var(--section-bg);
+    transition: all 0.3s ease;
+}
+
+.visi-misi-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.visi, .misi {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+    transition: all 0.3s ease;
+}
+
+.visi h3, .misi h3 {
+    color: var(--primary);
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.misi ul {
+    padding-left: 20px;
+}
+
+.misi li {
+    margin-bottom: 10px;
+}
+
+/* Guru & Staff */
+.staff-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.staff-card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+    border: 1px solid var(--border);
+}
+
+.staff-card:hover {
+    transform: translateY(-10px);
+}
+
+.staff-img {
+    height: 200px;
+    background-color: var(--section-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text);
+    border-bottom: 1px solid var(--border);
+}
+
+.staff-info {
+    padding: 20px;
+}
+
+.staff-info h4 {
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+.staff-info p {
+    color: var(--secondary);
+    font-size: 0.9rem;
+}
+
+/* Ekstrakurikuler */
+.ekskul-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.ekskul-card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+}
+
+.ekskul-img {
+    height: 200px;
+    background-color: var(--section-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text);
+    border-bottom: 1px solid var(--border);
+}
+
+.ekskul-info {
+    padding: 20px;
+}
+
+.ekskul-info h4 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+/* Prestasi */
+.prestasi {
+    background-color: var(--section-bg);
+    transition: all 0.3s ease;
+}
+
+.prestasi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.prestasi-card {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    border: 1px solid var(--border);
+    transition: all 0.3s ease;
+}
+
+.prestasi-icon {
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin-bottom: 20px;
+}
+
+.prestasi-card h4 {
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+/* Kontak */
+.kontak-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.kontak-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.info-icon {
+    width: 50px;
+    height: 50px;
+    background-color: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.kontak-form {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: var(--text);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font-size: 1rem;
+    color: var(--text);
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.1);
+}
+
+.form-group textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* Footer */
+footer {
+    background-color: #0f172a;
+    color: white;
+    padding: 60px 0 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-about h3,
+.footer-links h3,
+.footer-contact h3 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-about h3::after,
+.footer-links h3::after,
+.footer-contact h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 2px;
+    background-color: var(--accent);
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer-contact p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #374151;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #374151;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.social-links a:hover {
+    background-color: var(--primary);
+    transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .profile-content,
+    .visi-misi-container,
+    .kontak-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--header-bg);
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        padding: 15px;
+        max-width: none;
+        overflow: visible;
+    }
+    
+    nav.active {
+        display: block;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+    
+    nav a {
+        padding: 12px 15px;
+        display: block;
+        border-radius: 5px;
+    }
+    
+    nav a:hover {
+        background: var(--section-bg);
+    }
+    
+    .mobile-menu {
+        display: block;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .header-actions .search-box {
+        display: none;
+    }
+    
+    .header-container {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 1024px) {
+    nav {
+        max-width: 400px;
+    }
+    
+    nav ul {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 120px 0 80px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .section-title h2 {
+        font-size: 1.6rem;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+/* Detail Prestasi Section */
+.prestasi-detail-section {
+    margin-top: 50px;
+    padding: 30px;
+    background: var(--card-bg);
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+.prestasi-detail-section h3 {
+    text-align: center;
+    color: var(--primary);
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.detail-item {
+    padding: 15px;
+    background: var(--section-bg);
+    border-radius: 8px;
+    border-left: 4px solid var(--accent);
+}
+
+.detail-item h4 {
+    color: var(--primary);
+    margin-bottom: 5px;
+    font-size: 1rem;
+}
+
+.detail-item p {
+    color: var(--text);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.prestasi-detail {
+    font-size: 0.8rem;
+    color: var(--secondary);
+    margin-top: 5px;
+    font-style: italic;
+}
